@@ -1,27 +1,270 @@
-//////بستخدمها في حال بدي اجمع اكثر من ميثود سوا 
-let obj1={
-    prop1:1,
-    meth1: function(){
-        return this.prop1;
-    }
-}
-let obj2={
-    prop2:2,
-    meth2: function(){
-        return this.prop2;
-    }
-}
+// let user={
 
-let targetObject={
-    prop1:100, 
-    prop3:5,
-    
+// Name:"Saeed",
+// Age:22,
+// Gender:"Male"
+// };
+// console.log(user.Name);
+// console.log(user.Age);
+// console.log(user.Gender);
+
+//////////////////////////////////////////////////////
+
+// let user={
+
+// Name:"Saeed",
+// Age:22,
+// Gender:"Male"
+// };
+// console.log(user.Name);
+// console.log(user.Age);
+// console.log(user.Gender);
+
+////////////////////////////////////////////////////////
+
+// let con="Gender";
+// let user={
+
+// Name:"Saeed",
+// Age:22,
+// "Gender":"Male"
+// };
+// console.log(user.Name);
+// console.log(user.Age);
+// console.log(user[con]);
+
+///////////////////////////////////////////////////////
+
+// let user={
+// name:"Saeed",
+// Age:22,
+// };
+// console.log(user.name);
+// console.log(user.Age);
+///////////////////////////////////////////////////////
+// let na="name"
+// let user={
+// name:"Saeed",
+// Age:22,
+// };
+// console.log(user[na]);
+// console.log(user.Age);
+///////////////////////////////////////////////////////
+// let user = {
+//   name: "Saeed",
+//   age: 22,
+//   country: "Jordan"
+// };
+
+// for (let i in user) {
+//   console.log( user[i]);
+// }
+////////////////////////////////////////////////////////
+
+// let user = {
+//   name: "Saeed",
+//   age: 22,
+//   country: "Jordan"
+// };
+
+// Object.keys(user).forEach(function(key) {
+//   console.log( user[key]);
+// });
+////////////////////////////////////////////////////////
+
+// let user = {
+//   name: "Saeed",
+//   age: 22,
+//   gender:"Male"
+// };
+
+// let values = Object.values(user);
+
+// console.log(values);
+
+/////////////////////////////////////////////////////////
+// let user={
+// name:"Saeed",
+// age:22,
+// gender:"Male"
+// };
+// let entries=Object.entries(user);
+// console.log(entries);
+//////////////////////////////////////////////////////////
+// let obj1={
+//     name:"Saeed",
+//     age:22
+// };
+// let obj2={
+//     gender:"Male"
+// }
+// let allObjects=Object.assign(obj1,obj2);
+// console.log(allObjects);
+
+//////////////////////////////////////////////////////////
+
+// let user = {
+//   name: "Saeed",
+//   age: 22
+// };
+
+// Object.freeze(user);
+
+// user.age = 30;          
+// user.country = "JO";    
+// delete user.name;       
+// console.log(user);
+
+///////////////////////////////////////////////////////////
+
+
+let user = {
+  name: "Saeed",
+  age: 22
 };
-let finalObject=Object.assign(targetObject,obj1,obj2);
-finalObject.prop1=200; ////باخذ اخر رقم موجود فيها مش الي قبل 
-finalObject.prop2=4;
-console.log(finalObject)
+
+Object.seal(user);
+
+user.age = 30;    //I CAN CHANGE IT      
+user.country = "JO";    //I CAN NOT ADD IT
+delete user.name;       //I CAN NIT DELETE IT
+console.log(user);
 
 
-let NewObject=Object.assign({},obj1,{prop5:6,prop6:9})////هون عملت وحدة جديدة بنفسها
-console.log(NewObject);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
